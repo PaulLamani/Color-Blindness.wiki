@@ -1,0 +1,3 @@
+# COLOR BLINDESSS
+Most people with color blindness can't distinguish between certain shades of red and green. Less commonly, people with color blindness can't distinguish between shades of blue and yellow.
+
