@@ -6,6 +6,6 @@ Certain eye diseases and some medications also can cause color blindness.
 ## Smptoms
 People affected by color blindness may not be able to distinguish:
 
-Different shades of red and green
-Different shades of blue and yellow
-Any colors
+1)Different shades of red and green
+2)Different shades of blue and yellow
+3)Any colors
