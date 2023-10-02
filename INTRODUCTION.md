@@ -11,3 +11,7 @@ People affected by color blindness may not be able to distinguish:
 2)Different shades of blue and yellow
 
 3)Any colors
+
+## Causes 
+Seeing colors across the light spectrum is a complex process that begins with your eyes' ability to respond to different wavelengths of light.
+
