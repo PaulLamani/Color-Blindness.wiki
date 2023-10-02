@@ -7,5 +7,7 @@ Certain eye diseases and some medications also can cause color blindness.
 People affected by color blindness may not be able to distinguish:
 
 1)Different shades of red and green
+
 2)Different shades of blue and yellow
+
 3)Any colors
